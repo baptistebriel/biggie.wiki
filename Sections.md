@@ -1,5 +1,5 @@
-### Default
-Let's take a look at our `Default` section: this is the base `class` for all sections used in biggie.
+#### Default Section
+Let's take a look at the `Default` section: this is the base `class` for all sections used in biggie.
 
 ```javascript
 import framework from 'framework'
@@ -71,7 +71,7 @@ class Default {
 module.exports = Default
 ```
 
-### extends Default
+#### Sections that extends `Default`
 Now, let's take a look at the `Home` section which extends `Default`:
 
 ```javascript
