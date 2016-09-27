@@ -1,5 +1,3 @@
-## Utils functions
-
 <sup>`/assets/js/utils.js`</sup>
 
 ### CSS
